@@ -30,10 +30,24 @@
 | **column name** | **data type** | **details**                    |
 |-----------------|---------------|--------------------------------|
 | `id`            | integer       | not null, primary key          |
-| `user_id`       | string        | not null, indexed, foreign key |
-| `product_id`    | text          | not null, indexed, foreign key |
+| `user_id`       | integer       | not null, indexed, foreign key |
+| `product_id`    | integer       | not null, indexed, foreign key |
 | `quantity`      | integer       | not null                       |
 | `created_at`    | datetime      | not null                       |
 | `updated_at`    | datetime      | not null                       |
 - index on `user_id`
+- index on `product_id`
+
+### `reviews`
+
+| **column name** | **data type** | **details**                    |
+|-----------------|---------------|--------------------------------|
+| `id`            | integer       | not null, primary key          |
+| `user_id`       | integer       | not null, indexed, foreign key |
+| `product_id`    | integer       | not null, indexed, foreign key |
+| `title`         | string        | not null                       |
+| `body`          | text          | not null                       |
+| `created_at`    | datetime      | not null                       |
+| `updated_at`    | datetime      | not null                       |
+- index on `user_id, unique(`user_id, product_id)`
 - index on `product_id`
