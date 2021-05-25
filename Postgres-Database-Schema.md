@@ -25,13 +25,14 @@
 | `created_at`   | datetime      | not null              |
 | `updated_at`   | datetime      | not null              |
 
-### 
+### `carts`
 
 | **column name** | **data type** | **details**                    |
 |-----------------|---------------|--------------------------------|
 | `id`            | integer       | not null, primary key          |
 | `user_id`       | string        | not null, indexed, foreign key |
 | `product_id`    | text          | not null, indexed, foreign key |
+| `quantity`      | integer       | not null                       |
 | `created_at`    | datetime      | not null                       |
 | `updated_at`    | datetime      | not null                       |
 - index on `user_id`
