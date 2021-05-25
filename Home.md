@@ -1,3 +1,3 @@
 Welcome to the alwayzon wiki!
 
-[- MVP List](https://github.com/Lindax28/alwayzon/wiki/MVP-List)
+- [MVP List](https://github.com/Lindax28/alwayzon/wiki/MVP-List)
