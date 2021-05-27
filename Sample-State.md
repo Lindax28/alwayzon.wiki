@@ -89,7 +89,16 @@
                 title: "Great for holding water",
                 body: "Now I no longer have to use my pockets."
             }
-        }
+        },
+        ui: {
+            loading: true/false,
+            modal: true/false
+            },
+        errors: {
+            login: ["Incorrect username and/or password"],
+            signup: ["Email is already taken"],
+            reviewForm: ["Rating cannot be blank", "Review title cannot be blank", "Review cannot be blank"],
+            },
+        session: { currentUserId: 25 }
     }
 }
-```
