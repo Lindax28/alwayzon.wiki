@@ -1,4 +1,4 @@
-Alwayzon, an Amazon clone, is an e-commerce marketplace that allows users to browse a wide range of products and make online purchases.
+Alwayzon, an Amazon clone, is an e-commerce marketplace that allows users to browse a wide range of products and make online purchases. Users can rate and review products, as well as see other users' reviews.
 
 ### 1. Hosting on Heroku (06/01/2021, 1 day)
 ### 2. New account creation, login, and demo login (06/02/2021, 2 days)
