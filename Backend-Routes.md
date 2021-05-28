@@ -8,7 +8,7 @@
 ### `products`
 - `GET /api/products` - returns relevant products (filtered by `data`/`params`)
 - `GET /api/product/:id` - returns a product
-- `POST /api/product` - creates a review
+- `POST /api/product/:id` - creates a review
 - `PATCH /api/product/:id` - edits a review
 - `DELETE /api/product/:id` - deletes a review
 
