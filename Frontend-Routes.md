@@ -1,0 +1,17 @@
+- `/`
+    - `Navbar`
+    - `SearchBar`
+    - `ProductIndex`
+        - `ProductIndexItem`
+    - `ProductCategoryIndex`
+        - `ProductCategoryIndexItem`
+- `/login`
+    - `SessionForm`
+- `/signup`
+    - `SessionForm`
+- `/products`
+    - `ProductShow`
+- `/products/:productId`
+    - `ProductForm`
+- `/cart`
+    - `CartForm`
