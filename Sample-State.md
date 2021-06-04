@@ -47,7 +47,7 @@
                 reviewIds: [1]
             }
         },
-        cart_items: {
+        cartItems: {
             1: {
                 id: 1,
                 userId: 2,
