@@ -27,21 +27,24 @@
                 name: "water bottle",
                 description: "Holds lots of water.",
                 category: "Sports & Outdoors",
-                price: 19.50
+                price: 19.50,
+                reviewIds: [3]
             },
             2: {
                 id: 2,
                 name: "lotion",
                 description: "Gets the job done.",
                 category: "Beauty & Skincare",
-                price: 12.80
+                price: 12.80,
+                reviewIds: [2]
             },
             3: {
                 id: 3,
                 name: "hammer",
                 description: "Goes great with nails.",
                 category: "Tools & Home Improvement",
-                price: 10.25
+                price: 10.25,
+                reviewIds: [1]
             }
         },
         cart_items: {
