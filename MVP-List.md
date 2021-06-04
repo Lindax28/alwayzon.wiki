@@ -11,7 +11,7 @@ Alwayzon, an Amazon clone, is an e-commerce marketplace that allows users to bro
 - Provide filtering options to display certain products
 - Provide categories for displaying different groupings of products
 - Search bar to search product by name
-### 5. Shopping cart (06/07/2021, 1 day)
+### 5. Shopping cart (06/07/2021, 2 days)
 - Users can add and remove items from shopping cart
 ### 6. Checkout and payment processing (06/08/2021, 2 days)
 - Users can checkout products in shopping cart
