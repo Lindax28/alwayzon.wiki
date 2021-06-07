@@ -28,6 +28,7 @@
                 description: "Holds lots of water.",
                 category: "Sports & Outdoors",
                 price: 19.50,
+                imageUrl: "https://bottle.jpg"
                 reviewIds: [3]
             },
             2: {
@@ -36,6 +37,7 @@
                 description: "Gets the job done.",
                 category: "Beauty & Skincare",
                 price: 12.80,
+                imageUrl: "https://lotion.jpg"
                 reviewIds: [2]
             },
             3: {
@@ -44,6 +46,7 @@
                 description: "Goes great with nails.",
                 category: "Tools & Home Improvement",
                 price: 10.25,
+                imageUrl: "https://hammer.jpg"
                 reviewIds: [1]
             }
         },
